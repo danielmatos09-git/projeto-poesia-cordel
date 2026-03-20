@@ -1,0 +1,249 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Passion+One:wght@400;700;900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Passion+One:wght@400;700;900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1{
+    font-family: 'Passion One', sans-serif;
+    font-size: 5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+header p{
+    margin-top: 15px;
+    font-size: 1rem;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+header a:hover{
+    text-decoration: underline;
+}
+
+.conteudo{
+    background-color: #fff;
+    padding: 80px 60px;
+}
+
+.conteudo p{
+   font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.imagem{
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+    padding: 10vh 5vw;
+    color: white;
+    font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-style: italic;
+}
+
+#img1{
+    background-image: url('imagens/background001.jpg');
+}
+
+section.imagem p{
+    background: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 10px;
+}
+
+#img2{
+    background-image: url('imagens/background002.jpg');
+}
+
+.conteudo2{
+    background-color: white;
+    padding: 10vh 5vw;
+}
+
+.conteudo2 p{
+    font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.conteudo3{
+    background-color: white;
+    padding: 10vh 5vw;
+}
+
+.conteudo3 p{
+    font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.conteudo4{
+    background-color: #fff;
+    padding: 10vh 5vw;
+}
+
+.conteudo4 p{
+    font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.conteudo5{
+    background-color: white;
+    padding: 10vh 5vw;
+}
+
+.conteudo5 p{
+    font-family: 'Work Sans' sans-serif;
+    font-size: 3.5vw;
+    line-height: 2em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Smartphone */
+
+@media (max-width: 600px){
+    header{
+        padding: 30px 10px;
+    }
+
+    header h1{
+        font-size: 1.8em;
+    }
+
+    .conteudo{
+        text-align: left;
+        padding: 40px 20px;
+    }
+
+    .conteudo p{
+        font-size: 1.3em;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    .conteudo2{
+        text-align: left;
+        padding: 40px 20px;
+    }
+
+    .conteudo2 p{
+        font-size: 1.3em;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    .conteudo3{
+        text-align: left;
+        padding: 40px 20px;
+    }
+
+    .conteudo3 p{
+        font-size: 1.3em;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    .conteudo4{
+        text-align: left;
+        padding: 40px 20px;
+    }
+
+    .conteudo4 p{
+        font-size: 1.3em;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    .conteudo5{
+        text-align: left;
+        padding: 40px 20px;
+    }
+
+    .conteudo5 p{
+        font-size: 1.3em;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    .imagem{
+        background-attachment: scroll;
+    }
+
+    .imagem p{
+        padding: 20px;
+        font-size: 1.3em;
+    }
+
+    footer{
+        font-size: 0.8em;
+        padding: 6px 10px;
+    }
+}
+
+/* Tablet */
+
+@media (min-width: 601px) and (max-width: 1024px){
+    header h1{
+        font-size: 2.5em;
+    }
+
+    section{
+        padding: 50px 30px;
+        font-size: 1.1em;
+    }
+
+    .imagem{
+        background-attachment: scroll;
+    }
+
+    .imagem p{
+        padding: 18px;
+    }
+
+    footer{
+        padding: 8px 15px;
+        font-size: 0.9em;
+    }
+}
